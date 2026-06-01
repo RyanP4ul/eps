@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">eps</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_qr_code">QR Code</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_alerts">Alerts</string>
+</resources>
